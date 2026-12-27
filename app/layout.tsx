@@ -9,6 +9,7 @@ import { ServiceWorkerRegistrar } from './components/ServiceWorkerRegistrar';
 import './globals.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://vaultmark-app.vercel.app'),
   title: 'Vaultmark | Pendamping Pengaduan',
   description:
     'Rapikan bukti penagihan pinjol langkah demi langkah menjadi berkas pengaduan resmi. Cek legalitas OJK, sensor data pribadi, dan kendali penuh persetujuan di tangan Anda.',
@@ -21,10 +22,27 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
+      { url: '/icons/favicon.ico', sizes: 'any' },
+      { url: '/icons/icon-32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/icons/icon-64.png', sizes: '64x64', type: 'image/png' },
       { url: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
       { url: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
     ],
+    shortcut: ['/icons/favicon.ico'],
     apple: [{ url: '/icons/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
+  },
+  openGraph: {
+    title: 'Vaultmark | Pendamping Pengaduan',
+    description:
+      'Rapikan bukti penagihan pinjol langkah demi langkah menjadi berkas pengaduan resmi.',
+    images: [{ url: '/brand/vaultmark-hero-1024.png', width: 1024, height: 1024, alt: 'Logo Vaultmark 3D' }],
+  },
+  twitter: {
+    card: 'summary',
+    title: 'Vaultmark | Pendamping Pengaduan',
+    description:
+      'Rapikan bukti penagihan pinjol langkah demi langkah menjadi berkas pengaduan resmi.',
+    images: ['/brand/vaultmark-hero-1024.png'],
   },
 };
 

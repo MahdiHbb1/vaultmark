@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="public/icons/icon-512.png" alt="Logo Vaultmark" width="88" height="88" />
+  <img src="public/brand/vaultmark-hero-1024.png" alt="Logo Vaultmark 3D" width="112" height="112" />
   <h1>Vaultmark</h1>
   <p>
     <strong>Agentic Digital-Forensics &amp; Human-in-the-Loop Legal Companion for Consumer Debt-Collection Protection.</strong>
