@@ -1,10 +1,13 @@
 /* Vaultmark PWA service worker: offline app shell with network-first navigations. */
-const CACHE_NAME = 'vaultmark-shell-v4';
+const CACHE_NAME = 'vaultmark-shell-v5';
 const PRECACHE_URLS = [
   '/',
   '/kasus/baru',
   '/bantuan',
   '/manifest.json',
+  '/icons/favicon.ico',
+  '/icons/icon-32.png',
+  '/icons/icon-64.png',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
   '/icons/apple-touch-icon.png',
