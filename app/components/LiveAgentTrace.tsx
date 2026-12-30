@@ -442,7 +442,7 @@ export function LiveAgentTrace({
                 <li key={reg.chunk_id} className={styles.hairlineItem}>
                   <div className={styles.calloutTitleRow}>
                     <strong style={{ fontSize: '0.92rem' }}>
-                      {reg.law} ({reg.article})
+                      {reg.article} {reg.law}
                     </strong>
                     {scorePct > 0 && (
                       <span className={`${styles.statusPill} ${styles.pillIndigo} tabularNums`}>

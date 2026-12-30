@@ -226,7 +226,7 @@ export function ApprovalActionCenter({
     const redactedChronology = applyPreviewRedaction(drafts.pdf_chronology, redactedValues);
     const regulationLines =
       regulations.length > 0
-        ? regulations.map((reg) => `- ${reg.law}, ${reg.article}: ${reg.note}`)
+        ? regulations.map((reg) => `- ${reg.article} ${reg.law}: ${reg.note}`)
         : ['- Tidak ada rujukan pasal spesifik yang cocok otomatis.'];
     const attachmentLines = [
       `L-01. Identitas pelapor (pindaian KTP${letterDetails.isRepresented ? ' + surat kuasa' : ''})`,

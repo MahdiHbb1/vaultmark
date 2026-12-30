@@ -491,7 +491,7 @@ export function FormalComplaintLetter({
             {regulations.map((reg) => (
               <li key={reg.chunk_id}>
                 <strong>
-                  {reg.law}, {reg.article}
+                  {reg.article} {reg.law}
                 </strong>
                 : {reg.note}
               </li>
