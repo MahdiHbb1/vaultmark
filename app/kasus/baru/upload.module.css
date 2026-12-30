@@ -635,6 +635,9 @@
 
 /* Liquid Glass #2 on mobile: sticky submit bar */
 .mobileStickyBar {
+  position: sticky;
+  bottom: calc(74px + env(safe-area-inset-bottom, 0px));
+  z-index: 25;
   display: flex;
   flex-direction: column;
   padding: 10px;
@@ -662,6 +665,9 @@
     display: inline-flex;
   }
   .mobileStickyBar {
+    position: static;
+    bottom: auto;
+    z-index: auto;
     flex-direction: row;
     justify-content: flex-end;
     padding: 0;
