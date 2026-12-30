@@ -81,9 +81,9 @@
 
 .eyebrow {
   font-family: var(--font-mono), monospace;
-  font-size: 0.66rem;
+  font-size: var(--type-xs);
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   color: #00a88f;
 }
 
@@ -94,9 +94,9 @@
   padding: 3px 8px;
   border-radius: 4px;
   font-family: var(--font-mono), monospace;
-  font-size: 0.6rem;
+  font-size: var(--type-xs);
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.04em;
 }
 
 .livePillActive {
@@ -129,7 +129,7 @@
 
 .evidenceMeta {
   font-family: var(--font-mono), monospace;
-  font-size: 0.68rem;
+  font-size: var(--type-xs);
   color: #9bb0c6;
 }
 
@@ -152,9 +152,9 @@
 
 .telemetryKey {
   font-family: var(--font-mono), monospace;
-  font-size: 0.58rem;
+  font-size: var(--type-xs);
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   color: #9bb0c6;
 }
 
@@ -168,7 +168,7 @@
 
 .telemetrySub {
   font-family: var(--font-mono), monospace;
-  font-size: 0.65rem;
+  font-size: var(--type-xs);
   color: #7cf0dc;
 }
 
@@ -255,7 +255,7 @@
 
 .nodeIndex {
   font-family: var(--font-mono), monospace;
-  font-size: 0.64rem;
+  font-size: var(--type-xs);
   font-weight: 700;
   color: #9bb0c6;
 }
@@ -304,10 +304,10 @@
 
 .nodeLabel {
   font-family: var(--font-display), sans-serif;
-  font-size: 0.82rem;
+  font-size: var(--type-sm);
   font-weight: 700;
   color: #f2efe9;
-  line-height: 1.2;
+  line-height: 1.25;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -315,7 +315,7 @@
 
 .nodeMeta {
   font-family: var(--font-mono), monospace;
-  font-size: 0.6rem;
+  font-size: var(--type-xs);
   color: #9bb0c6;
   white-space: nowrap;
   overflow: hidden;
@@ -324,7 +324,7 @@
 
 .nodeTiming {
   font-family: var(--font-mono), monospace;
-  font-size: 0.64rem;
+  font-size: var(--type-xs);
   font-weight: 700;
   color: #b6c2d1;
   padding-top: 6px;
@@ -383,16 +383,16 @@
 
 .barTitle {
   font-family: var(--font-mono), monospace;
-  font-size: 0.64rem;
+  font-size: var(--type-xs);
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   color: #d1dbe8;
   text-transform: uppercase;
 }
 
 .barLegend {
   font-family: var(--font-mono), monospace;
-  font-size: 0.64rem;
+  font-size: var(--type-xs);
   color: #9bb0c6;
 }
 
@@ -439,14 +439,14 @@
 
 .barIdx {
   font-family: var(--font-mono), monospace;
-  font-size: 0.6rem;
+  font-size: var(--type-xs);
   font-weight: 700;
   color: #9bb0c6;
 }
 
 .barVal {
   font-family: var(--font-mono), monospace;
-  font-size: 0.62rem;
+  font-size: var(--type-xs);
   color: #f2efe9;
   white-space: nowrap;
 }

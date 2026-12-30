@@ -112,9 +112,9 @@
   bottom: max(28px, env(safe-area-inset-bottom));
   font-family: var(--font-sans), sans-serif;
   color: var(--text-muted);
-  font-size: 0.64rem;
+  font-size: var(--type-xs);
   font-weight: 600;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
 }
 
 @keyframes pulse {

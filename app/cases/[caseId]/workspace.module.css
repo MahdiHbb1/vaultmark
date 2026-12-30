@@ -93,8 +93,8 @@
 }
 
 .pageSub {
-  font-size: 0.94rem;
-  line-height: 1.58;
+  font-size: var(--type-base);
+  line-height: 1.62;
   text-wrap: pretty;
   color: var(--text-secondary);
   margin-top: 4px;
@@ -137,14 +137,14 @@
 }
 
 .mutedText {
-  font-size: 0.9rem;
+  font-size: var(--type-base);
   line-height: 1.62;
   text-wrap: pretty;
   color: var(--text-secondary);
 }
 
 .guidanceLead {
-  font-size: 0.95rem;
+  font-size: var(--type-base);
   line-height: 1.65;
   text-wrap: pretty;
   color: var(--text-primary);
@@ -155,9 +155,9 @@
   align-items: center;
   width: fit-content;
   font-family: var(--font-mono), monospace;
-  font-size: 0.68rem;
+  font-size: var(--type-xs);
   font-weight: 600;
-  padding: 2px 7px;
+  padding: 2px 8px;
   border-radius: 6px;
   background-color: var(--bg-subtle);
   color: var(--text-muted);
@@ -206,7 +206,7 @@
   border-radius: 7px;
   background-color: var(--bg-canvas);
   color: var(--text-secondary);
-  font-size: 0.74rem;
+  font-size: var(--type-xs);
   font-weight: 700;
   white-space: nowrap;
   flex-shrink: 0;
@@ -242,8 +242,8 @@
   border-radius: var(--radius-control);
   border: none;
   background-color: var(--primary);
-  color: #ffffff;
-  font-size: 0.9rem;
+  color: var(--primary-ink);
+  font-size: var(--type-sm);
   font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
@@ -528,7 +528,7 @@
 
 .activityMeta {
   font-family: var(--font-mono), monospace;
-  font-size: 0.74rem;
+  font-size: var(--type-xs);
   color: var(--text-muted);
   margin-top: 2px;
 }
@@ -623,7 +623,7 @@
   height: 26px;
   border-radius: var(--radius-pill);
   background-color: var(--primary);
-  color: #ffffff;
+  color: var(--primary-ink);
   font-size: 0.8rem;
   font-weight: 700;
   display: inline-flex;
@@ -694,7 +694,7 @@
 
 .disensorChip {
   font-family: var(--font-mono), monospace;
-  font-size: 0.74rem;
+  font-size: var(--type-xs);
   font-weight: 700;
   padding: 3px 8px;
   border-radius: 3px;
@@ -770,7 +770,7 @@
   border: 1px solid var(--border-subtle);
   border-radius: 14px;
   padding: 18px;
-  font-size: 0.9rem;
+  font-size: var(--type-base);
   line-height: 1.65;
   color: var(--text-primary);
   white-space: pre-wrap;
@@ -913,7 +913,7 @@
 }
 
 .auditHash {
-  font-size: 0.74rem;
+  font-size: var(--type-xs);
   color: var(--text-secondary);
   word-break: break-all;
 }
@@ -978,7 +978,7 @@
 .msgUser {
   align-self: flex-end;
   background-color: var(--primary);
-  color: #ffffff;
+  color: var(--primary-ink);
 }
 
 .msgCopilot {
