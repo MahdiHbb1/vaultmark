@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="public/brand/vaultmark-hero-1024.png" alt="Logo Vaultmark 3D" width="112" height="112" />
+  <img src="public/brand/vaultmark-hero-1024.png" alt="Logo Vaultmark Orbital V-Seal" width="112" height="112" />
   <h1>Vaultmark</h1>
   <p>
     <strong>Agentic Digital-Forensics &amp; Human-in-the-Loop Legal Companion for Consumer Debt-Collection Protection.</strong>
@@ -339,7 +339,8 @@ vaultmark/
 ├── public/
 │   ├── manifest.json               # PWA manifest (192/512/maskable icons)
 │   ├── sw.js                       # Offline app-shell service worker
-│   └── icons/                      # PNG icons (192, 512, maskable, Apple touch)
+│   ├── brand/                      # Orbital V-Seal 3D hero & production SVG brand kit
+│   └── icons/                      # PNG icons (32, 64, 192, 512, maskable, Apple touch, favicon.ico)
 ├── docs/
 │   ├── ADR.md                      # Consolidated Architecture Decision Records ADR-001..005
 │   ├── adr/                        # Per-ADR records (ADR-001..005 + index)

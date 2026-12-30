@@ -23,6 +23,7 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: '/icons/favicon.ico', sizes: 'any' },
+      { url: '/brand/svg/vaultmark-favicon.svg', type: 'image/svg+xml' },
       { url: '/icons/icon-32.png', sizes: '32x32', type: 'image/png' },
       { url: '/icons/icon-64.png', sizes: '64x64', type: 'image/png' },
       { url: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
     title: 'Vaultmark | Pendamping Pengaduan',
     description:
       'Rapikan bukti penagihan pinjol langkah demi langkah menjadi berkas pengaduan resmi.',
-    images: [{ url: '/brand/vaultmark-hero-1024.png', width: 1024, height: 1024, alt: 'Logo Vaultmark 3D' }],
+    images: [{ url: '/brand/vaultmark-hero-1024.png', width: 1024, height: 1024, alt: 'Logo Vaultmark Orbital V-Seal' }],
   },
   twitter: {
     card: 'summary',
