@@ -119,19 +119,19 @@ def _build_deterministic_guidance(
     explained: list[str] = []
     if has_threat:
         explained.append(
-            "Ancaman Bersyarat: Penagih memaksa pembayaran dengan mengancam penyebaran data atau intimidasi (melanggar UU ITE Pasal 29 & Pasal 27B)."
+            "Ancaman Bersyarat: Penagih memaksa pembayaran dengan mengancam penyebaran data atau intimidasi (melanggar Pasal 29 dan Pasal 27B Undang-Undang Nomor 1 Tahun 2024 tentang Informasi dan Transaksi Elektronik)."
         )
     if has_exposure:
         explained.append(
-            "Penyebaran Data Pribadi / Kontak Pihak Ketiga: Membocorkan KTP atau status utang ke atasan atau keluarga melanggar UU PDP Pasal 65 ayat (2)."
+            "Penyebaran Data Pribadi / Kontak Pihak Ketiga: Membocorkan KTP atau status utang ke atasan atau keluarga melanggar Pasal 65 ayat (2) Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi."
         )
     if has_harassment:
         explained.append(
-            "Intimidasi & Penghinaan: Tekanan psikis atau kata merendahkan melanggar UU ITE Pasal 27A serta POJK No. 22 Tahun 2023."
+            "Intimidasi & Penghinaan: Tekanan psikis atau kata merendahkan melanggar Pasal 27A Undang-Undang Nomor 1 Tahun 2024 tentang Informasi dan Transaksi Elektronik serta Pasal 62 POJK No. 22 Tahun 2023."
         )
     if timeline.flooding_detected:
         explained.append(
-            f"Frekuensi Kontak Berlebihan: Terdeteksi {timeline.max_contacts_per_day} kontak dalam 1 hari kalender, melewati batas wajar 3 kali/hari pada POJK No. 22 Tahun 2023 Pasal 62 ayat (2) huruf d."
+            f"Frekuensi Kontak Berlebihan: Terdeteksi {timeline.max_contacts_per_day} kontak dalam 1 hari kalender, melewati batas wajar 3 kali/hari pada Pasal 62 ayat (2) huruf d POJK No. 22 Tahun 2023."
         )
     elif has_spam:
         explained.append(
@@ -139,7 +139,7 @@ def _build_deterministic_guidance(
         )
     if timeline.out_of_hours_detected:
         explained.append(
-            "Penagihan di Luar Jam Operasional: Ditemukan waktu penagihan di luar jam 08.00-20.00 waktu setempat sesuai POJK No. 22 Tahun 2023 Pasal 62 ayat (2) huruf e."
+            "Penagihan di Luar Jam Operasional: Ditemukan waktu penagihan di luar jam 08.00-20.00 waktu setempat sesuai Pasal 62 ayat (2) huruf e POJK No. 22 Tahun 2023."
         )
     if timeline.needs_human_verification_ids:
         explained.append(
@@ -202,7 +202,7 @@ def _build_deterministic_guidance(
                 channel_name="Patroli Siber Polri & Komdigi",
                 contact_or_portal="patrolisiber.id / aduankonten.id / SPKT Polres terdekat",
                 what_to_send="Kronologi ancaman bersyarat, bukti penyebaran foto KTP/status utang, serta tangkapan layar dari saksi.",
-                why_this_channel="Menangani unsur pidana UU ITE (Pasal 29/27B/27A), UU PDP (Pasal 65), dan KUHP Nasional UU No. 1/2023 (Pasal 448/482/483).",
+                why_this_channel="Menangani unsur pidana Pasal 29/27B/27A Undang-Undang Nomor 1 Tahun 2024, Pasal 65 Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi, dan Pasal 391/448/482/483 Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana.",
             )
         )
         next_steps.append(
@@ -238,7 +238,7 @@ def _build_deterministic_guidance(
                 step_order=3,
                 channel_name="Kirim Balasan Formal ke Penagih (Opsional)",
                 contact_or_portal="Draf tersedia di tab Balasan Tegas pada tahap Periksa",
-                what_to_send="Pemberitahuan tertulis bahwa seluruh pesan sedang didokumentasikan sesuai POJK 22/2023 & UU PDP.",
+                what_to_send="Pemberitahuan tertulis bahwa seluruh pesan sedang didokumentasikan sesuai Pasal 62 POJK No. 22 Tahun 2023 dan Pasal 65 Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.",
                 why_this_channel="Menegaskan batas hukum tanpa memicu pertengkaran personal.",
             )
         )

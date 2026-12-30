@@ -77,9 +77,9 @@ class CaseCopilot:
                     retry_options=types.HttpRetryOptions(attempts=1),
                 ),
             )
-            regs = "; ".join(f"{r['law']} {r['article']}: {r['note']}" for r in record.get("regulations", []))
+            regs = "; ".join(f"{r['article']} {r['law']}: {r['note']}" for r in record.get("regulations", []))
             live_rag = "; ".join(
-                f"{r['law']} {r['article']} ({int(r.get('relevance_score', 0) * 100)}%)"
+                f"{r['article']} {r['law']} ({int(r.get('relevance_score', 0) * 100)}%)"
                 for r in live_rag_hits
             )
             guidance = record.get("guidance") or {}
@@ -202,8 +202,8 @@ class CaseCopilot:
             regs = record.get("regulations", [])
             combined_regs = regs or live_rag_hits
             reg_summary = (
-                ", ".join(f"{r['law']} {r['article']}" for r in combined_regs[:4])
-                or "POJK No. 22 Tahun 2023"
+                ", ".join(f"{r['article']} {r['law']}" for r in combined_regs[:4])
+                or "Pasal 62 POJK No. 22 Tahun 2023"
             )
 
             wants_shorten = any(w in lowered for w in ("persingkat", "ringkas untuk appk", "padatkan"))
@@ -289,7 +289,7 @@ class CaseCopilot:
                     art = r.article if hasattr(r, "article") else r["article"]
                     note = r.note if hasattr(r, "note") else r["note"]
                     remedy = (r.sanction_or_remedy if hasattr(r, "sanction_or_remedy") else r.get("sanction_or_remedy")) or ""
-                    bullets.append(f"- {law} ({art}): {note}" + (f" Tindak lanjut: {remedy}" if remedy else ""))
+                    bullets.append(f"- {art} {law}: {note}" + (f" Tindak lanjut: {remedy}" if remedy else ""))
                 reply = (
                     "Pasal hukum relevan dari penelusuran Hybrid RAG untuk kasus ini:\n"
                     + "\n".join(bullets)

@@ -1,30 +1,30 @@
 [
   {
     "chunk_id": "uu-ite-pasal-29",
-    "law": "UU No. 11/2008 jo. UU No. 19/2016 jo. UU No. 1/2024 (UU ITE)",
+    "law": "Undang-Undang Nomor 1 Tahun 2024 tentang Perubahan Kedua atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik",
     "article": "Pasal 29",
     "note": "Larangan mengirim informasi elektronik atau pesan yang berisi ancaman kekerasan atau menakut-nakuti yang ditujukan secara pribadi.",
     "citation_snippet": "Setiap orang dengan sengaja dan tanpa hak mengirimkan Informasi Elektronik dan/atau Dokumen Elektronik secara langsung kepada korban yang berisi ancaman kekerasan atau menakut-nakuti yang ditujukan secara pribadi.",
     "sanction_or_remedy": "Pelaporan pidana ke Patroli Siber Polri / Bareskrim dengan bukti hash tangkapan layar dan nomor pengirim.",
     "applicable_categories": ["THREAT"],
     "applies_to_legality": ["LEGAL_OJK", "ILEGAL_TERIDENTIFIKASI", "TIDAK_TERDAFTAR"],
-    "keywords": ["ancaman", "bersyarat", "kekerasan", "menakut-nakuti", "ancam", "bayar atau", "sebar"]
+    "keywords": ["ancaman", "bersyarat", "kekerasan", "menakut-nakuti", "ancam", "bayar atau", "sebar", "uu ite"]
   },
   {
     "chunk_id": "uu-ite-pasal-27b",
-    "law": "UU No. 1/2024 (Perubahan Kedua UU ITE)",
-    "article": "Pasal 27B ayat (1)-(2)",
+    "law": "Undang-Undang Nomor 1 Tahun 2024 tentang Perubahan Kedua atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik",
+    "article": "Pasal 27B ayat (1) dan (2)",
     "note": "Larangan mendistribusikan informasi elektronik dengan maksud menguntungkan diri secara melawan hukum melalui ancaman pengungkapan rahasia atau pencemaran agar korban membayar.",
     "citation_snippet": "Setiap Orang dengan sengaja dan tanpa hak mendistribusikan Informasi Elektronik dengan ancaman membuka rahasia untuk memaksa korban menyerahkan sejumlah uang.",
     "sanction_or_remedy": "Laporan tindak pidana siber (pemerasan/pengancaman digital) ke Patroli Siber Polri serta pemblokiran nomor oleh Komdigi.",
     "applicable_categories": ["THREAT", "DATA_EXPOSURE"],
     "applies_to_legality": ["LEGAL_OJK", "ILEGAL_TERIDENTIFIKASI", "TIDAK_TERDAFTAR"],
-    "keywords": ["pemerasan", "mengungkap rahasia", "sebar ktp", "kalau tidak bayar", "ancam sebar", "paksa bayar"]
+    "keywords": ["pemerasan", "mengungkap rahasia", "sebar ktp", "kalau tidak bayar", "ancam sebar", "paksa bayar", "uu ite"]
   },
   {
     "chunk_id": "pojk-22-2023-pasal-62-2ab",
     "law": "POJK No. 22 Tahun 2023 tentang Pelindungan Konsumen dan Masyarakat di Sektor Jasa Keuangan",
-    "article": "Pasal 62 ayat (2) huruf a-b",
+    "article": "Pasal 62 ayat (2) huruf a dan b",
     "note": "Pelaku Usaha Jasa Keuangan (PUJK) dilarang melakukan penagihan dengan ancaman, kekerasan fisik/verbal, mempermalukan konsumen, atau merendahkan martabat.",
     "citation_snippet": "PUJK wajib memastikan penagihan dilakukan tanpa penggunaan cara ancaman, kekerasan, dan/atau tindakan yang bersifat mempermalukan konsumen.",
     "sanction_or_remedy": "Sanksi administratif OJK (peringatan tertulis, denda, hingga pencabutan izin usaha) melalui laporan resmi APPK OJK.",
@@ -79,7 +79,7 @@
   {
     "chunk_id": "pojk-40-2024-pasal-161-164",
     "law": "POJK No. 40 Tahun 2024 tentang Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI)",
-    "article": "Pasal 161 jo. Pasal 164 & Pasal 144 ayat (2) (menggantikan POJK 10/2022)",
+    "article": "Pasal 161 jo. Pasal 164 dan Pasal 144 ayat (2)",
     "note": "Penyelenggara LPBBTI wajib menjaga kerahasiaan data pribadi, memperoleh persetujuan eksplisit pengguna, serta hanya mengakses kamera, mikrofon, dan lokasi (CAMILAN) tanpa menyedot daftar kontak atau galeri perangkat.",
     "citation_snippet": "Penyelenggara wajib menerapkan prinsip kerahasiaan dan integritas data pribadi, memperoleh persetujuan eksplisit atas akses data, serta mencantumkan ketentuan akses dan mekanisme penagihan secara transparan.",
     "sanction_or_remedy": "Laporkan aplikasi berizin yang meminta akses daftar kontak/galeri tanpa izin ke APPK OJK untuk audit kepatuhan POJK 40/2024.",
@@ -89,74 +89,74 @@
   },
   {
     "chunk_id": "uu-ite-pasal-27a",
-    "law": "UU No. 1/2024 (Perubahan Kedua UU ITE)",
+    "law": "Undang-Undang Nomor 1 Tahun 2024 tentang Perubahan Kedua atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik",
     "article": "Pasal 27A",
     "note": "Larangan menyerang kehormatan atau nama baik orang lain dengan menuduhkan suatu hal melalui sistem elektronik agar diketahui umum (seperti pesan massal ke atasan atau grup).",
     "citation_snippet": "Setiap Orang dengan sengaja menyerang kehormatan atau nama baik orang lain dengan cara menuduhkan suatu hal supaya hal tersebut diketahui umum dalam bentuk Informasi Elektronik.",
     "sanction_or_remedy": "Kumpulkan bukti tangkapan layar dari saksi penerima (atasan/keluarga) sebagai barang bukti pelaporan pencemaran nama baik.",
     "applicable_categories": ["HARASSMENT", "DATA_EXPOSURE"],
     "applies_to_legality": ["LEGAL_OJK", "ILEGAL_TERIDENTIFIKASI", "TIDAK_TERDAFTAR"],
-    "keywords": ["kehormatan", "nama baik", "penghinaan", "malu", "grup", "broadcast", "fitnah"]
+    "keywords": ["kehormatan", "nama baik", "penghinaan", "malu", "grup", "broadcast", "fitnah", "uu ite"]
   },
   {
     "chunk_id": "uu-pdp-pasal-65-2",
-    "law": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-    "article": "Pasal 65 ayat (2) jo. Pasal 67 ayat (2)",
+    "law": "Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+    "article": "Pasal 65 ayat (2)",
     "note": "Larangan mengungkapkan data pribadi yang bukan miliknya secara melawan hukum, termasuk foto KTP, nomor HP pribadi, alamat, maupun status utang kepada pihak lain.",
-    "citation_snippet": "Setiap Orang dilarang secara melawan hukum mengungkapkan Data Pribadi yang bukan miliknya; pelanggaran diancam pidana penjara maksimal 4 tahun dan/atau denda.",
-    "sanction_or_remedy": "Pastikan data sensitif Anda disensor sebelum dibagikan ke pihak lain dan laporkan penyebaran KTP/status utang ke Polri & Komdigi.",
+    "citation_snippet": "Setiap Orang dilarang secara melawan hukum mengungkapkan Data Pribadi yang bukan miliknya.",
+    "sanction_or_remedy": "Pastikan data sensitif disensor sebelum dibagikan ke pihak lain dan laporkan penyebaran KTP/status utang ke Komdigi; untuk eskalasi pidana pelaku di Polri, mengacu pada Pasal 67 ayat (2) Undang-Undang Nomor 27 Tahun 2022.",
     "applicable_categories": ["DATA_EXPOSURE", "THREAT"],
     "applies_to_legality": ["LEGAL_OJK", "ILEGAL_TERIDENTIFIKASI", "TIDAK_TERDAFTAR"],
-    "keywords": ["data pribadi", "ktp", "foto", "kontak", "atasan", "keluarga", "penyebaran", "status utang", "privasi"]
+    "keywords": ["data pribadi", "ktp", "foto", "kontak", "atasan", "keluarga", "penyebaran", "status utang", "privasi", "uu pdp"]
   },
   {
     "chunk_id": "uu-pdp-pasal-65-1",
-    "law": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)",
-    "article": "Pasal 65 ayat (1) jo. Pasal 67 ayat (1)",
+    "law": "Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+    "article": "Pasal 65 ayat (1)",
     "note": "Larangan memperoleh atau mengumpulkan data pribadi yang bukan miliknya secara melawan hukum untuk tujuan mempermalukan atau memaksa pembayaran.",
     "citation_snippet": "Setiap Orang dilarang secara melawan hukum memperoleh atau mengumpulkan Data Pribadi yang bukan miliknya dengan maksud untuk menguntungkan diri sendiri atau orang lain.",
-    "sanction_or_remedy": "Segera cabut izin aplikasi pinjol ilegal di pengaturan ponsel, ganti kata sandi akun penting, dan arsipkan bukti pengumpulan kontak tanpa izin.",
+    "sanction_or_remedy": "Segera cabut izin aplikasi pinjol ilegal di pengaturan ponsel, ganti kata sandi akun penting, dan arsipkan bukti pengumpulan kontak tanpa izin; untuk eskalasi pidana pelaku di Polri, mengacu pada Pasal 67 ayat (1) Undang-Undang Nomor 27 Tahun 2022.",
     "applicable_categories": ["DATA_EXPOSURE"],
     "applies_to_legality": ["ILEGAL_TERIDENTIFIKASI", "TIDAK_TERDAFTAR"],
-    "keywords": ["kumpul data", "ambil kontak", "sadapan kontak", "ilegal", "tanpa izin"]
+    "keywords": ["kumpul data", "ambil kontak", "sadapan kontak", "ilegal", "tanpa izin", "uu pdp"]
   },
   {
     "chunk_id": "uu-ite-pasal-32",
-    "law": "UU No. 11/2008 jo. UU No. 1/2024 (UU ITE)",
+    "law": "Undang-Undang Nomor 1 Tahun 2024 tentang Perubahan Kedua atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik",
     "article": "Pasal 32",
     "note": "Tindakan tanpa hak mengubah, menambah, mengurangi, melakukan transmisi, merusak, menghilangkan, atau memindahkan dokumen elektronik milik orang lain.",
     "citation_snippet": "Setiap Orang dengan sengaja dan tanpa hak memindahkan atau mentransfer Informasi Elektronik dan/atau Dokumen Elektronik kepada Sistem Elektronik Orang lain yang tidak berhak.",
     "sanction_or_remedy": "Amankan bukti transfer/pengiriman foto KTP atau manipulasi foto oleh penagih untuk laporan siber.",
     "applicable_categories": ["DATA_EXPOSURE"],
     "applies_to_legality": ["LEGAL_OJK", "ILEGAL_TERIDENTIFIKASI", "TIDAK_TERDAFTAR"],
-    "keywords": ["dokumen elektronik", "transfer", "edit foto", "rekayasa", "tanpa hak"]
+    "keywords": ["dokumen elektronik", "transfer", "edit foto", "rekayasa", "tanpa hak", "uu ite"]
   },
   {
     "chunk_id": "kuhp-2023-pasal-448",
-    "law": "UU No. 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana (KUHP Nasional)",
-    "article": "Pasal 448 ayat (1) (menggantikan Pasal 335 KUHP lama)",
+    "law": "Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana",
+    "article": "Pasal 448 ayat (1)",
     "note": "Pemaksaan terhadap seseorang supaya melakukan, tidak melakukan, atau membiarkan sesuatu dengan memakai kekerasan atau ancaman kekerasan secara melawan hukum.",
-    "citation_snippet": "Setiap orang yang secara melawan hukum memaksa orang lain supaya melakukan, tidak melakukan, atau membiarkan sesuatu, dengan kekerasan atau ancaman kekerasan, dipidana sesuai KUHP Nasional.",
+    "citation_snippet": "Setiap orang yang secara melawan hukum memaksa orang lain supaya melakukan, tidak melakukan, atau membiarkan sesuatu, dengan kekerasan atau ancaman kekerasan, dipidana sesuai Kitab Undang-Undang Hukum Pidana.",
     "sanction_or_remedy": "Cocok dilampirkan dalam laporan polisi untuk teror penagihan yang menimbulkan ketakutan dan intimidasi fisik.",
     "applicable_categories": ["THREAT", "HARASSMENT"],
     "applies_to_legality": ["ILEGAL_TERIDENTIFIKASI", "TIDAK_TERDAFTAR"],
-    "keywords": ["pemaksaan", "ketakutan", "teror", "datang ke rumah", "ilegal", "kuhp nasional", "pasal 448"]
+    "keywords": ["pemaksaan", "ketakutan", "teror", "datang ke rumah", "ilegal", "kuhp nasional", "kuhp", "pasal 448"]
   },
   {
     "chunk_id": "kuhp-2023-pasal-482-483",
-    "law": "UU No. 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana (KUHP Nasional)",
-    "article": "Pasal 482 jo. Pasal 483 (menggantikan Pasal 368-369 KUHP lama)",
+    "law": "Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana",
+    "article": "Pasal 482 jo. Pasal 483",
     "note": "Pemerasan dan pengancaman dengan ancaman pencemaran lisan/tertulis atau membuka rahasia agar korban menyerahkan uang secara melawan hukum.",
     "citation_snippet": "Setiap orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum memaksa orang dengan kekerasan, ancaman pencemaran, atau ancaman membuka rahasia untuk menyerahkan uang diancam pidana pemerasan dan pengancaman.",
     "sanction_or_remedy": "Jangan transfer uang tebusan penghapusan data; laporkan ke SPKT/Reskrim Polri dengan kronologi lengkap dan rekening tujuan pelaku.",
     "applicable_categories": ["THREAT", "DATA_EXPOSURE"],
     "applies_to_legality": ["ILEGAL_TERIDENTIFIKASI", "TIDAK_TERDAFTAR"],
-    "keywords": ["peras", "tebusan", "bunga mencekik", "ancaman pencemaran", "transfer paksa", "kuhp nasional", "pasal 482", "pasal 483"]
+    "keywords": ["peras", "tebusan", "bunga mencekik", "ancaman pencemaran", "transfer paksa", "kuhp nasional", "kuhp", "pasal 482", "pasal 483"]
   },
   {
     "chunk_id": "afpi-etika-penagihan",
     "law": "Kode Etik AFPI (Pedoman Perilaku Penyelenggara LPBBTI)",
-    "article": "Standar Etika & Jam Penagihan",
+    "article": "Standar Etika dan Jam Penagihan",
     "note": "Penagih anggota AFPI wajib menjaga kerahasiaan data debitur, dilarang mengintimidasi, wajib memakai identitas resmi perusahaan, dan dilarang menagih melebihi kewajaran.",
     "citation_snippet": "Penyelenggara wajib mematuhi batas frekuensi komunikasi penagihan, jam operasional, dan larangan keras menagih kepada pihak di luar konsumen.",
     "sanction_or_remedy": "Kirim tembusan laporan ke layanan pengaduan AFPI (pengaduan@afpi.or.id) bersamaan dengan pelaporan APPK OJK 157.",
@@ -166,7 +166,7 @@
   },
   {
     "chunk_id": "uu-p2sk-pasal-237-247",
-    "law": "UU No. 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan (UU P2SK)",
+    "law": "Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan",
     "article": "Pasal 237 jo. Pasal 247",
     "note": "Pinjaman daring tanpa izin resmi OJK termasuk kegiatan usaha sektor keuangan ilegal; Satgas PASTI berwenang memblokir aplikasi, situs, rekening, serta berkoordinasi untuk penegakan hukum pidana.",
     "citation_snippet": "Setiap pihak dilarang melakukan penghimpunan dana, penyaluran pinjaman, atau kegiatan sektor keuangan tanpa izin otoritas berwenang.",
@@ -177,13 +177,13 @@
   },
   {
     "chunk_id": "kuhp-2023-pasal-391",
-    "law": "UU No. 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana (KUHP Nasional)",
-    "article": "Pasal 391 ayat (1)-(2) (menggantikan Pasal 263 KUHP lama)",
+    "law": "Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana",
+    "article": "Pasal 391 ayat (1) dan (2)",
     "note": "Pembuatan atau penggunaan surat palsu yang mengatasnamakan kepolisian, kejaksaan, pengadilan, atau somasi fiktif untuk menakut-nakuti debitur merupakan tindak pidana pemalsuan surat.",
     "citation_snippet": "Setiap orang yang membuat secara tidak benar atau memalsu surat yang dapat menimbulkan suatu hak, perikatan, atau pembebasan utang, atau menggunakannya seolah-olah asli, diancam pidana pemalsuan surat.",
     "sanction_or_remedy": "Simpan dokumen atau tangkapan layar surat panggilan palsu tanpa mentransfer uang, lalu laporkan ke SPKT/Reskrim Polri.",
     "applicable_categories": ["THREAT", "HARASSMENT"],
     "applies_to_legality": ["LEGAL_OJK", "ILEGAL_TERIDENTIFIKASI", "TIDAK_TERDAFTAR"],
-    "keywords": ["surat panggilan", "palsu", "kepolisian", "pengadilan", "kejaksaan", "somasi palsu", "pemalsuan", "penangkapan", "bap"]
+    "keywords": ["surat panggilan", "palsu", "kepolisian", "pengadilan", "kejaksaan", "somasi palsu", "pemalsuan", "penangkapan", "bap", "kuhp"]
   }
 ]

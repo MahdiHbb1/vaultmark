@@ -90,6 +90,9 @@ def test_rag_uses_pojk_40_2024_and_kuhp_nasional_2023_never_repealed_laws() -> N
     raw_items = json.loads(corpus_path.read_text(encoding="utf-8"))
     assert all("POJK No. 10/POJK.05/2022" not in item["law"] for item in raw_items)
     assert all(item["law"] != "KUHP" for item in raw_items)
+    assert all("KUHP lama" not in item["article"] and "KUHP lama" not in item["note"] for item in raw_items)
+    assert all("POJK 10/2022" not in item["article"] for item in raw_items)
+    assert all("Pasal 67" not in item["article"] for item in raw_items)
 
     legal_chunks = retrieve_regulations(
         categories=["DATA_EXPOSURE"],
@@ -105,17 +108,46 @@ def test_rag_uses_pojk_40_2024_and_kuhp_nasional_2023_never_repealed_laws() -> N
         legality_status=LegalityStatus.ILEGAL_TERIDENTIFIKASI,
     )
     assert any(
-        "UU No. 1 Tahun 2023" in chunk.law and "Pasal 448" in chunk.article
+        "Undang-Undang Nomor 1 Tahun 2023" in chunk.law and "Pasal 448" in chunk.article
         for chunk in illegal_chunks
     )
     assert any(
-        "UU No. 1 Tahun 2023" in chunk.law and "Pasal 482" in chunk.article
+        "Undang-Undang Nomor 1 Tahun 2023" in chunk.law and "Pasal 482" in chunk.article
         for chunk in illegal_chunks
     )
     assert any(
-        "UU No. 1 Tahun 2023" in chunk.law and "Pasal 391" in chunk.article
+        "Undang-Undang Nomor 1 Tahun 2023" in chunk.law and "Pasal 391" in chunk.article
         for chunk in illegal_chunks
     )
+
+
+def test_complaint_plan_formats_pasal_first_citations() -> None:
+    from app.schemas import EvidenceAnalysis, LegalityResult, SeverityLevel, TimelineFinding, ViolationCategory
+    from app.tools.complaint_planner import prepare_complaint_plan
+
+    analysis = EvidenceAnalysis(
+        evidence_id="ev-1",
+        category=ViolationCategory.DATA_EXPOSURE,
+        severity=SeverityLevel.HIGH,
+        reason="Status utang disebarkan ke kontak kantor.",
+        confidence=95,
+        entities=[],
+    )
+    legality = LegalityResult(
+        query_names=["PinjamKilat Abadi"],
+        matched_name="PinjamKilat Abadi",
+        status=LegalityStatus.ILEGAL_TERIDENTIFIKASI,
+        recommended_channels=["Satgas PASTI OJK"],
+        rationale="Terindikasi ilegal.",
+    )
+    timeline = TimelineFinding(ordered_events=[], contacts_per_day={})
+    regs = retrieve_regulations(
+        categories=["DATA_EXPOSURE"],
+        legality_status=LegalityStatus.ILEGAL_TERIDENTIFIKASI,
+    )
+    draft = prepare_complaint_plan("VM-TEST-1234", [analysis], legality, timeline, regs)
+    assert "- Pasal " in draft.email_body
+    assert "KUHP lama" not in draft.email_body
 
 
 def test_ojk_matching_handles_corporate_and_noisy_names() -> None:

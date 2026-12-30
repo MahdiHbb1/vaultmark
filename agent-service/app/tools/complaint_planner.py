@@ -73,7 +73,7 @@ def prepare_complaint_plan(
 
     pdf_chronology = "\n".join(chronology_lines) if chronology_lines else "Belum ada kronologi yang dapat disusun."
 
-    reg_lines = [f"- {reg.law}, {reg.article}: {reg.note}" for reg in regulations]
+    reg_lines = [f"- {reg.article} {reg.law}: {reg.note}" for reg in regulations]
     reg_block = "\n".join(reg_lines) if reg_lines else "- Belum ada indikasi pelanggaran pasal spesifik."
 
     status_label = (
@@ -111,12 +111,16 @@ def prepare_complaint_plan(
         "Hormat kami,\nPelapor (via Vaultmark)"
     )
 
-    cited_short = regulations[0].law + " " + regulations[0].article if regulations else "POJK No. 22 Tahun 2023"
+    cited_short = (
+        f"{regulations[0].article} {regulations[0].law}"
+        if regulations
+        else "Pasal 62 POJK No. 22 Tahun 2023"
+    )
     reply_draft = (
         f"Kepada Yth. Tim Penagihan {org_display},\n\n"
         "Saya mencatat seluruh komunikasi penagihan Anda sebagai bukti digital yang sah. "
         f"Harap diketahui bahwa intimidasi, ancaman, penagihan berulang di luar batas wajar, maupun penyebaran data ke pihak ketiga "
-        f"melanggar {cited_short} serta UU PDP No. 27 Tahun 2022.\n\n"
+        f"melanggar {cited_short} serta Pasal 65 Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.\n\n"
         "Mohon agar komunikasi penagihan selanjutnya hanya dilakukan secara sopan, proporsional, dan langsung kepada saya sesuai regulasi yang berlaku."
     )
 
