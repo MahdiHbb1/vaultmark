@@ -218,7 +218,7 @@
 }
 
 .dropTitle {
-  color: var(--text-primary);
+  color: var(--text-heading);
   font-family: var(--font-display), sans-serif;
   font-size: 1.08rem;
   font-weight: 700;
@@ -326,6 +326,7 @@
 
 .sectionTitle {
   margin-top: 4px;
+  color: var(--text-heading);
   font-size: 1.18rem;
   letter-spacing: -0.025em;
 }
@@ -405,7 +406,7 @@
 
 .fileName {
   overflow: hidden;
-  color: var(--text-primary);
+  color: var(--text-heading);
   font-size: 0.86rem;
   font-weight: 700;
   text-overflow: ellipsis;
@@ -527,6 +528,7 @@
 }
 
 .contextTitle {
+  color: var(--text-heading);
   font-size: 1.18rem;
   letter-spacing: -0.025em;
 }

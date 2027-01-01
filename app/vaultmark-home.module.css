@@ -59,7 +59,7 @@
 .proofStat::before { position: absolute; top: -42px; right: -38px; width: 120px; height: 120px; border-radius: 50%; background: radial-gradient(circle,color-mix(in srgb,var(--primary) 15%,transparent),transparent 72%); content: ''; pointer-events: none; }
 .statValue { color: var(--primary); font-family: var(--font-display),sans-serif; font-size: clamp(1.55rem,2.4vw,2rem); font-weight: 800; letter-spacing: -.06em; line-height: 1; }
 .statCopy { display: flex; flex-direction: column; gap: 5px; }
-.statLabel { color: var(--text-primary); font-size: var(--type-sm); font-weight: 750; line-height: 1.4; }
+.statLabel { color: var(--text-heading); font-size: var(--type-sm); font-weight: 750; line-height: 1.4; }
 .statHint { color: var(--text-secondary); font-size: var(--type-sm); line-height: 1.5; }
 .statSource { margin-top: auto; padding: 5px 10px; border: 1px solid color-mix(in srgb,var(--primary) 17%,var(--border-subtle)); border-radius: 999px; background: var(--primary-container); color: var(--primary-on-container); font-size: var(--type-xs); font-weight: 750; letter-spacing: .04em; }
 .statsFootnote { max-width: 760px; color: var(--text-muted); font-size: var(--type-xs); line-height: 1.55; }
@@ -68,20 +68,20 @@
 .quickGuide { display: flex; flex-direction: column; gap: 17px; padding: 20px 0 8px; border-top: 1px solid var(--border-subtle); }
 .quickGuideHeader,.demoHeading { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; }
 .sectionEyebrow { display: block; color: var(--primary); font-size: var(--type-xs); font-weight: 800; letter-spacing: .1em; }
-.sectionTitle { margin-top: 5px; color: var(--text-primary); font-family: var(--font-display),sans-serif; font-size: clamp(1.25rem,2.4vw,1.6rem); letter-spacing: -.04em; }
+.sectionTitle { margin-top: 5px; color: var(--text-heading); font-family: var(--font-display),sans-serif; font-size: clamp(1.25rem,2.4vw,1.6rem); letter-spacing: -.04em; }
 .sectionIntro { max-width: 380px; color: var(--text-secondary); font-size: var(--type-sm); line-height: 1.58; }
 .quickSteps { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0; margin: 0; padding: 0; list-style: none; }
 .quickStep { position: relative; display: grid; min-width: 0; grid-template-columns: 38px 1fr; grid-template-rows: auto auto; align-items: center; gap: 4px 11px; padding: 12px 15px; border-right: 1px solid var(--border-subtle); }
 .quickStep:last-child { border-right: 0; }
 .stepNumber { position: absolute; top: 10px; right: 13px; color: var(--primary); font-family: var(--font-mono),monospace; font-size: var(--type-xs); font-weight: 700; }
 .stepIcon { display: grid; width: 38px; height: 38px; grid-row: span 2; place-items: center; border: 1px solid color-mix(in srgb,var(--primary) 18%,var(--border-subtle)); border-radius: 12px; background: var(--primary-container); color: var(--primary-on-container); }
-.quickStep strong { align-self: end; padding-right: 26px; color: var(--text-primary); font-size: var(--type-base); line-height: 1.3; }
+.quickStep strong { align-self: end; padding-right: 26px; color: var(--text-heading); font-size: var(--type-base); line-height: 1.3; }
 .quickStep small { align-self: start; color: var(--text-secondary); font-size: var(--type-sm); line-height: 1.5; }
 .promiseNote { display: flex; align-items: center; gap: 8px; padding: 9px 12px; border-left: 2px solid var(--primary); color: var(--text-secondary); font-size: var(--type-sm); font-weight: 600; line-height: 1.5; }
 .promiseNote svg { flex: 0 0 auto; }
 
 .resumeCard { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 17px 20px; border-left: 3px solid var(--primary); }
-.resumeCopy h2 { margin-top: 4px; color: var(--text-primary); font-size: var(--type-lg); }
+.resumeCopy h2 { margin-top: 4px; color: var(--text-heading); font-size: var(--type-lg); }
 .resumeButton { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: 7px; padding: 0 16px; border-radius: 11px; background: var(--primary); color: var(--primary-ink); font-size: var(--type-sm); font-weight: 750; text-decoration: none; }
 .resumeButton:hover { background: var(--primary-hover); color: var(--primary-ink); }
 
@@ -96,7 +96,7 @@
 .demoBadge { max-width: 78%; overflow: hidden; padding: 5px 10px; border-radius: 999px; font-size: var(--type-xs); font-weight: 750; text-overflow: ellipsis; white-space: nowrap; }
 .demoBadgeWarn { background: var(--tertiary-container); color: var(--tertiary-on-container); }
 .demoBadgeSafe { background: var(--primary-container); color: var(--primary-on-container); }
-.demoTitle { color: var(--text-primary); font-family: var(--font-display),sans-serif; font-size: var(--type-md); font-weight: 750; line-height: 1.3; }
+.demoTitle { color: var(--text-heading); font-family: var(--font-display),sans-serif; font-size: var(--type-md); font-weight: 750; line-height: 1.3; }
 .demoDescription { color: var(--text-secondary); font-size: var(--type-sm); line-height: 1.55; }
 .demoAction { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; color: var(--primary); font-size: var(--type-sm); font-weight: 750; }
 .stateBox { display: flex; align-items: flex-start; gap: 10px; padding: 13px 15px; border: 1px solid var(--glass-border); border-radius: 18px; background: var(--glass-bg); box-shadow: var(--glass-shadow); -webkit-backdrop-filter: blur(16px) saturate(145%); backdrop-filter: blur(16px) saturate(145%); color: var(--text-secondary); font-size: var(--type-sm); line-height: 1.55; }

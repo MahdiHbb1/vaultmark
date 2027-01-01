@@ -51,16 +51,10 @@
   width: 88px;
   height: 88px;
   place-items: center;
-  border: 1px solid var(--glass-dark-border);
-  border-radius: 20px;
-  background: var(--glass-dark-bg);
-  box-shadow: var(--glass-dark-shadow);
-  -webkit-backdrop-filter: blur(18px) saturate(160%);
-  backdrop-filter: blur(18px) saturate(160%);
 }
 
 .logoFrame img {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .wordmark {

@@ -9,7 +9,7 @@ interface BrandLogoProps {
 export function BrandLogo({ variant = 'full', size = 34 }: BrandLogoProps) {
   const icon = (
     <Image
-      src="/icons/icon-192.png"
+      src="/brand/svg/vaultmark-symbol-small.svg"
       alt=""
       width={size}
       height={size}

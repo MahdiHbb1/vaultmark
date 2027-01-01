@@ -877,7 +877,8 @@
   backdrop-filter: none;
 }
 :global([data-theme='dark']) .stage { --guide-ink: #a9e8d4; border: 0; background: transparent; box-shadow: none; }
-.title { color: var(--guide-ink); }
+.title { color: #063d37; }
+:global([data-theme='dark']) .title { color: #a9e8d4; }
 .paperText { fill: var(--guide-ink); }
 .paperSubtext { fill: #49665f; font-family: var(--font-sans),sans-serif; font-size: 12px; font-weight: 600; }
 :global([data-theme='dark']) .paperSubtext { fill: #b9dfd3; }
