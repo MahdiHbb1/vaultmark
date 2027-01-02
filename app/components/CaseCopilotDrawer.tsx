@@ -103,6 +103,11 @@ export function CaseCopilotDrawer({
           </button>
         </div>
 
+        <p className={styles.copilotNotice}>
+          Rujukan pasal bersifat indikatif untuk membantu menyusun kronologi, bukan nasihat hukum
+          atau penetapan pasal final penyidik.
+        </p>
+
         <div className={styles.drawerBody}>
           {messages.map((msg, idx) => (
             <div

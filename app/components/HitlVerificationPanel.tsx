@@ -153,31 +153,63 @@ export function HitlVerificationPanel({
             Bukti berikut terlihat buram atau terpotong. Periksa kembali isinya atau tahan untuk
             verifikasi manual:
           </span>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginTop: '4px' }}>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', marginTop: '4px' }}>
             {timeline.needs_human_verification_ids.map((evId) => {
               const held = heldEvidenceIds.includes(evId);
+              const analysis = analyses.find((a) => a.evidence_id === evId);
               return (
-                <label
+                <div
                   key={evId}
-                  className={styles.toggleLabel}
                   style={{
-                    padding: '6px 10px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '4px',
+                    padding: '8px 12px',
                     borderRadius: '10px',
                     backgroundColor: 'var(--bg-surface)',
                     border: '1px solid var(--tertiary-border)',
                   }}
                 >
-                  <input
-                    type="checkbox"
-                    className={styles.toggleCheckbox}
-                    checked={held}
-                    disabled={locked}
-                    onChange={() => onToggleHoldEvidence(evId)}
-                  />
-                  <span>
-                    <span className="monoCode">{evId}</span>: Tahan untuk verifikasi manual
-                  </span>
-                </label>
+                  <div
+                    style={{
+                      display: 'flex',
+                      flexWrap: 'wrap',
+                      alignItems: 'center',
+                      justifyContent: 'space-between',
+                      gap: '8px',
+                    }}
+                  >
+                    <label className={styles.toggleLabel}>
+                      <input
+                        type="checkbox"
+                        className={styles.toggleCheckbox}
+                        checked={held}
+                        disabled={locked}
+                        onChange={() => onToggleHoldEvidence(evId)}
+                      />
+                      <span>
+                        <span className="monoCode">{evId}</span>: Tahan untuk verifikasi manual
+                      </span>
+                    </label>
+                    {analysis && (
+                      <span className={`${styles.statusPill} ${styles.pillAmber}`}>
+                        Keyakinan {analysis.confidence}% (ambang &lt; 70%)
+                      </span>
+                    )}
+                  </div>
+                  {analysis?.reason && (
+                    <span
+                      style={{
+                        fontSize: 'var(--type-xs)',
+                        lineHeight: 1.45,
+                        color: 'var(--text-secondary)',
+                        paddingLeft: '26px',
+                      }}
+                    >
+                      {analysis.reason}
+                    </span>
+                  )}
+                </div>
               );
             })}
           </div>

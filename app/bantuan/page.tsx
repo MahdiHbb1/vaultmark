@@ -84,8 +84,20 @@ export default function BantuanPage() {
                   <span>
                     <strong>APPK OJK</strong>
                     <br />
-                    Ajukan pengaduan di <span className="monoCode">kontak157.ojk.go.id</span> atau
-                    telepon <span className="monoCode">157</span>.
+                    Ajukan pengaduan di{' '}
+                    <a
+                      href="https://kontak157.ojk.go.id/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={styles.channelLink}
+                    >
+                      kontak157.ojk.go.id
+                    </a>{' '}
+                    atau telepon{' '}
+                    <a href="tel:157" className={styles.channelLink}>
+                      157
+                    </a>
+                    .
                   </span>
                 </li>
                 <li>
@@ -95,8 +107,16 @@ export default function BantuanPage() {
                   <span>
                     <strong>AFPI</strong>
                     <br />
-                    Laporkan dugaan pelanggaran etik oleh penyelenggara berizin melalui asosiasi
-                    fintech pendanaan bersama.
+                    Laporkan dugaan pelanggaran etik oleh penyelenggara berizin melalui{' '}
+                    <a
+                      href="https://afpi.or.id/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={styles.channelLink}
+                    >
+                      afpi.or.id
+                    </a>
+                    .
                   </span>
                 </li>
                 <li>
@@ -134,7 +154,19 @@ export default function BantuanPage() {
                     <strong>Satgas PASTI OJK</strong>
                     <br />
                     Laporkan entitas keuangan ilegal melalui{' '}
-                    <span className="monoCode">satgaspasti@ojk.go.id</span>.
+                    <a
+                      href="https://sipasti.ojk.go.id/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={styles.channelLink}
+                    >
+                      sipasti.ojk.go.id
+                    </a>{' '}
+                    atau{' '}
+                    <a href="mailto:satgaspasti@ojk.go.id" className={styles.channelLink}>
+                      satgaspasti@ojk.go.id
+                    </a>
+                    .
                   </span>
                 </li>
                 <li>
@@ -145,7 +177,15 @@ export default function BantuanPage() {
                     <strong>Kementerian Komdigi</strong>
                     <br />
                     Laporkan nomor penagih, tautan APK, dan konten pemerasan di{' '}
-                    <span className="monoCode">aduankonten.id</span>.
+                    <a
+                      href="https://aduankonten.id/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={styles.channelLink}
+                    >
+                      aduankonten.id
+                    </a>
+                    .
                   </span>
                 </li>
                 <li>
@@ -156,7 +196,16 @@ export default function BantuanPage() {
                     <strong>Patroli Siber Polri</strong>
                     <br />
                     Untuk pemerasan, ancaman kekerasan, atau penyebaran data pribadi (UU No. 1
-                    Tahun 2023 KUHP Nasional, UU PDP No. 27/2022, &amp; UU ITE).
+                    Tahun 2023 KUHP Nasional, UU PDP No. 27/2022, &amp; UU ITE), laporkan melalui{' '}
+                    <a
+                      href="https://patrolisiber.id/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={styles.channelLink}
+                    >
+                      patrolisiber.id
+                    </a>
+                    .
                   </span>
                 </li>
               </ul>

@@ -616,6 +616,12 @@ export function ApprovalActionCenter({
             })}
           </div>
 
+          <p className={styles.uploadGuideNote} role="note">
+            Catatan unggah &amp; pembuktian: pastikan total ukuran berkas PDF di bawah 10 MB
+            (batas unggah portal APPK OJK), dan simpan perangkat beserta tangkapan layar asli
+            untuk verifikasi Pasal 5 sampai 6 UU ITE.
+          </p>
+
           {/* Collapsed-by-default 100% Browser-Local Optional Form */}
           <div>
             <button

@@ -574,3 +574,22 @@
 .limitsCard { border-color: color-mix(in srgb,var(--primary) 18%,var(--glass-border)); }
 .ctaCard { background: linear-gradient(145deg,color-mix(in srgb,var(--primary-container) 82%,var(--glass-bg)),var(--glass-bg)); }
 .grid .card:first-child,.grid .card:nth-child(2) { border-radius: 24px; }
+
+.channelLink {
+  color: var(--primary);
+  font-family: var(--font-mono), monospace;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.channelLink:hover {
+  color: var(--primary-hover);
+}
+
+.channelLink:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: 3px;
+}

@@ -442,7 +442,7 @@ function CaseWorkspaceInner() {
       sessionTitle={reporterName}
       sessionSubtitle={reporterPhone}
     >
-      <div className={styles.pageStack}>
+      <div className={`${styles.pageStack} ${styles.workspaceRoot}`}>
         {/* Case Top Meta Row */}
         <div className={`${styles.topMetaRow} noPrint`}>
           <span className={styles.caseIdText}>
@@ -505,7 +505,7 @@ function CaseWorkspaceInner() {
 
         {/* Step 1: Brankas Bukti in Case View */}
         {activeStep === 1 && caseRecord && (
-          <div className={styles.pageStack}>
+          <div className={`${styles.pageStack} ${styles.workspaceRoot}`}>
             <div className={styles.headerActionRow}>
               <div>
                 <h1 className={styles.pageTitle}>Kumpulan bukti kasus</h1>
