@@ -387,6 +387,7 @@ function CaseWorkspaceInner() {
 
   let dockProps: {
     loading?: boolean;
+    loadingPhase?: 'starting' | 'finishing';
     loadingText?: string;
     scrollTargetId?: string;
     scrollLabel?: string;
@@ -404,6 +405,7 @@ function CaseWorkspaceInner() {
   } else if (activeStep === 2 && loading) {
     dockProps = {
       loading: true,
+      loadingPhase: completedToolsCount >= 4 ? 'finishing' : 'starting',
       loadingText: `Memeriksa (${completedToolsCount}/6)`,
       scrollTargetId: 'log-aktivitas-title',
       scrollLabel: 'Log proses',

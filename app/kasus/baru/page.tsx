@@ -10,9 +10,11 @@ import {
   IconCopy,
   IconFileImage,
   IconFileText,
+  IconLoader,
   IconTrash,
   IconUpload,
 } from '../../components/BuktiIcons';
+import { useLoadingPhase } from '../../hooks/useLoadingPhase';
 import { CaseStepper } from '../../components/CaseStepper';
 import { computeSha256Hex } from '../../services/agentApi';
 import { generateCaseId } from '../../utils/caseId';
@@ -66,6 +68,7 @@ export default function NewCasePage() {
   const [autoRedactPii, setAutoRedactPii] = useState(true);
   const [formError, setFormError] = useState('');
   const [startingCase, setStartingCase] = useState(false);
+  const startingPhase = useLoadingPhase(startingCase);
   const [copiedHashId, setCopiedHashId] = useState<string | null>(null);
 
   const handleCopyHash = async (id: string, sha256: string) => {
@@ -262,7 +265,10 @@ export default function NewCasePage() {
 
               <button
                 type="submit"
-                className={`${styles.primaryBtn} ${styles.desktopCta}`}
+                className={`${styles.primaryBtn} ${styles.desktopCta} vmBeamBtn`}
+                data-loading={startingCase ? 'true' : undefined}
+                data-loading-phase={startingPhase === 'finishing' ? 'finishing' : undefined}
+                aria-busy={startingCase}
                 disabled={
                   validFiles.length < MIN_UPLOAD_FILES ||
                   hashingFiles ||
@@ -270,10 +276,11 @@ export default function NewCasePage() {
                   !draftCaseId
                 }
               >
+                {startingCase && <IconLoader size={16} className="spinIcon" />}
                 <span>
                   {startingCase ? 'Membuka penyelidikan...' : 'Jalankan penyelidikan'}
                 </span>
-                <IconArrowRight size={17} />
+                {!startingCase && <IconArrowRight size={17} />}
               </button>
             </div>
           </div>
@@ -552,7 +559,10 @@ export default function NewCasePage() {
         <div className={styles.mobileStickyBar}>
           <button
             type="submit"
-            className={styles.primaryBtn}
+            className={`${styles.primaryBtn} vmBeamBtn`}
+            data-loading={startingCase ? 'true' : undefined}
+            data-loading-phase={startingPhase === 'finishing' ? 'finishing' : undefined}
+            aria-busy={startingCase}
             disabled={
               validFiles.length < MIN_UPLOAD_FILES ||
               hashingFiles ||
@@ -560,10 +570,11 @@ export default function NewCasePage() {
               !draftCaseId
             }
           >
+            {startingCase && <IconLoader size={16} className="spinIcon" />}
             <span>
               {startingCase ? 'Membuka penyelidikan...' : 'Jalankan penyelidikan'}
             </span>
-            <IconArrowRight size={17} />
+            {!startingCase && <IconArrowRight size={17} />}
           </button>
         </div>
       </form>

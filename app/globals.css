@@ -846,3 +846,76 @@ textarea:disabled {
 [data-theme='dark'] .brandMark {
   color: #4ec3a8;
 }
+
+@property --vm-beam-angle {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@keyframes vmBeamOrbit {
+  to {
+    --vm-beam-angle: 360deg;
+  }
+}
+
+.vmBeamBtn {
+  position: relative;
+  isolation: isolate;
+}
+
+.vmBeamBtn[data-loading='true'] {
+  cursor: wait;
+  opacity: 1;
+}
+
+.vmBeamBtn[data-loading='true']::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  padding: 2px;
+  background: conic-gradient(
+    from var(--vm-beam-angle),
+    transparent 0deg,
+    transparent 215deg,
+    rgba(124, 240, 220, 0.55) 270deg,
+    #7cf0dc 315deg,
+    #ffffff 345deg,
+    transparent 360deg
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 2;
+  animation: vmBeamOrbit 1.45s linear infinite;
+}
+
+[data-theme='dark'] .vmBeamBtn[data-loading='true']::before {
+  background: conic-gradient(
+    from var(--vm-beam-angle),
+    transparent 0deg,
+    transparent 210deg,
+    rgba(0, 168, 143, 0.55) 265deg,
+    #7cf0dc 315deg,
+    #e6fff9 348deg,
+    transparent 360deg
+  );
+}
+
+.vmBeamBtn[data-loading='true'][data-loading-phase='finishing']::before {
+  animation-duration: 0.78s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vmBeamBtn[data-loading='true']::before {
+    animation: none;
+    background: none;
+    border: 2px solid var(--primary-on-container);
+    -webkit-mask: none;
+    mask: none;
+  }
+}

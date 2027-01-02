@@ -8,8 +8,10 @@ import {
   IconCopilot,
   IconFileText,
   IconHitlGate,
+  IconLoader,
   IconRedact,
 } from './BuktiIcons';
+import { useLoadingPhase } from '../hooks/useLoadingPhase';
 import {
   DraftPackage,
   EntityItem,
@@ -71,6 +73,7 @@ export function HitlVerificationPanel({
   errorMessage = '',
 }: HitlVerificationPanelProps) {
   const [activeTab, setActiveTab] = useState<DraftTab>('pdf');
+  const savingPhase = useLoadingPhase(saving);
 
   const groupedEntities: Array<{
     groupKey: string;
@@ -373,7 +376,7 @@ export function HitlVerificationPanel({
               className={`${styles.tabBtn} ${activeTab === 'reply' ? styles.tabBtnActive : ''}`}
               onClick={() => setActiveTab('reply')}
             >
-              Balasan Tegas
+              Balasan
             </button>
           </div>
 
@@ -410,12 +413,16 @@ export function HitlVerificationPanel({
         </button>
         <button
           type="button"
-          className={styles.primaryBtn}
+          className={`${styles.primaryBtn} vmBeamBtn`}
+          data-loading={saving ? 'true' : undefined}
+          data-loading-phase={savingPhase === 'finishing' ? 'finishing' : undefined}
+          aria-busy={saving}
           disabled={locked || saving}
           onClick={onNextStep}
         >
-          <span>{saving ? 'Menyimpan checkpoint...' : 'Lanjut ke persetujuan'}</span>
-          <IconArrowRight size={18} />
+          {saving && <IconLoader size={16} className="spinIcon" />}
+          <span>{saving ? 'Menyimpan...' : 'Lanjut ke persetujuan'}</span>
+          {!saving && <IconArrowRight size={18} />}
         </button>
       </footer>
     </div>

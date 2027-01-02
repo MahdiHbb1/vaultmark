@@ -11,10 +11,12 @@ import {
   IconCopy,
   IconFileText,
   IconHitlGate,
+  IconLoader,
   IconMail,
   IconPrint,
   IconShieldSeal,
 } from './BuktiIcons';
+import { useLoadingPhase } from '../hooks/useLoadingPhase';
 import {
   buildExhibitCode,
   buildShortCaseRef,
@@ -127,6 +129,7 @@ export function ApprovalActionCenter({
   onPrevStep,
 }: ApprovalActionCenterProps) {
   const [confirmFacts, setConfirmFacts] = useState(false);
+  const submittingPhase = useLoadingPhase(submitting);
   const [confirmPrivacy, setConfirmPrivacy] = useState(false);
   const [confirmSandbox, setConfirmSandbox] = useState(false);
   const [copiedAppk, setCopiedAppk] = useState(false);
@@ -434,7 +437,10 @@ export function ApprovalActionCenter({
 
             <button
               type="button"
-              className={styles.primaryBtn}
+              className={`${styles.primaryBtn} vmBeamBtn`}
+              data-loading={submitting ? 'true' : undefined}
+              data-loading-phase={submittingPhase === 'finishing' ? 'finishing' : undefined}
+              aria-busy={submitting}
               disabled={!allChecked || submitting || !drafts}
               onClick={() =>
                 onApprove({
@@ -444,7 +450,11 @@ export function ApprovalActionCenter({
                 })
               }
             >
-              <IconHitlGate size={17} />
+              {submitting ? (
+                <IconLoader size={17} className="spinIcon" />
+              ) : (
+                <IconHitlGate size={17} />
+              )}
               <span>{submitting ? 'Menjalankan...' : 'Setujui dan jalankan'}</span>
             </button>
 
@@ -456,7 +466,7 @@ export function ApprovalActionCenter({
                 onClick={onOpenCopilot}
               >
                 <IconCopilot size={16} />
-                <span>Ubah draf (Asisten AI)</span>
+                <span>Ubah draf (AI)</span>
               </button>
 
               <button
@@ -524,10 +534,7 @@ export function ApprovalActionCenter({
             </div>
           )}
 
-          <div
-            className="noPrint"
-            style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', marginTop: '8px' }}
-          >
+          <div className={`${styles.postExecActions} noPrint`}>
             <button
               type="button"
               className={styles.primaryBtn}

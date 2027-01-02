@@ -7,6 +7,7 @@ import styles from './FloatingWorkspaceDock.module.css';
 interface FloatingWorkspaceDockProps {
   visible: boolean;
   loading?: boolean;
+  loadingPhase?: 'starting' | 'finishing';
   loadingText?: string;
   scrollTargetId?: string;
   scrollLabel?: string;
@@ -18,6 +19,7 @@ interface FloatingWorkspaceDockProps {
 export function FloatingWorkspaceDock({
   visible,
   loading = false,
+  loadingPhase = 'starting',
   loadingText,
   scrollTargetId,
   scrollLabel,
@@ -99,7 +101,11 @@ export function FloatingWorkspaceDock({
       aria-label="Pintasan navigasi cepat"
       aria-hidden={!shouldShow}
     >
-      <div className={styles.dockCapsule}>
+      <div
+        className={`${styles.dockCapsule} vmBeamBtn`}
+        data-loading={loading ? 'true' : undefined}
+        data-loading-phase={loading && loadingPhase === 'finishing' ? 'finishing' : undefined}
+      >
         {hasDualActions ? (
           <>
             <button

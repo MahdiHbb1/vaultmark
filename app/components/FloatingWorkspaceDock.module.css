@@ -2,7 +2,7 @@
 .dockWrap {
   position: fixed;
   left: 50%;
-  bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+  bottom: calc(100px + env(safe-area-inset-bottom, 0px));
   z-index: 40;
   max-width: calc(100vw - 24px);
   transform: translate(-50%, 16px);
